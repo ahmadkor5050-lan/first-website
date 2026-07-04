@@ -1,0 +1,7 @@
+git status به ما میگه چه چیزهایی عوض شدن
+
+git add .
+
+git commit -m "your message"
+
+git push

@@ -6,16 +6,37 @@ p {
  }
 
  h1 {
-    border: 3px solid red;
+    border: 3px dotted red;
     background-color: aqua;
     text-align: center;
     padding-top: 100px;
     padding-bottom: 100px;
     border-radius: 500px;
  border-top-left-radius: 30px;border-bottom-right-radius :200px ;
+ transition: all 3s linear;
+ }
+
+ h1:hover {
+   background-color: green;
  }
 
  .list-farsi {
 /* rtl: right to left, ltr: left to right */
    direction: rtl;
+ }
+ .test{
+  width: 300px; 
+  height: 400px;
+  background-color: black;
+  border-width: 5px;
+  border-style: dashed;
+  border-color: blue;
+  
+ }
+ .test:hover{
+   background-color: brown;
+   transition: all 2s linear;
+   width: 50px;
+   height:100px ;
+   transform: rotate(30deg);
  }
